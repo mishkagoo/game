@@ -1,0 +1,6 @@
+{
+  "name": "Pardon the Turkey!",
+  "description": "Interactive B1 English Thanksgiving quest-quiz where players save Barnaby the Turkey from the oven and guide him to a Presidential Pardon at the White House.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
